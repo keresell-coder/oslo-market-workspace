@@ -7,6 +7,8 @@ in staging and the prior published bundle remains intact.
 from __future__ import annotations
 
 import copy
+import hashlib
+import re
 import json
 import math
 import os
@@ -66,13 +68,114 @@ def history_rows(server, rows, now=None):
     return sorted(by_day.values(), key=lambda r: (r["symbol"], r["date"]))
 
 
+# Keep well clear of GitHub's 100 MiB blob limit, including UTF-8 bytes.
+HISTORY_MAX_BYTES = 80 * 1024 * 1024
+HISTORY_INDEX = "fundamentals-history.json"
+HISTORY_SHARD_PATTERN = re.compile(r"fundamentals-history/part-[0-9]{6,}\.json")
+
+
+def compact_json(value):
+    return (json.dumps(value, separators=(",", ":"), sort_keys=True, ensure_ascii=False, allow_nan=False) + "\n").encode("utf-8")
+
+
+def write_history(output_dir, document, max_bytes=HISTORY_MAX_BYTES):
+    """Write the old data contract when it fits; otherwise emit validated shards."""
+    output_dir = Path(output_dir)
+    index = output_dir / HISTORY_INDEX
+    output_dir.mkdir(parents=True, exist_ok=True)
+    # The caller builds in a clean candidate directory, never in the live tree.
+    compact = compact_json(document)
+    if len(compact) <= max_bytes:
+        index.write_bytes(compact)
+        return [HISTORY_INDEX]
+
+    del compact
+    shard_base = b'{"rows":['
+    shard_end = b']}\n'
+    shard_entries, items = [], []
+    size = len(shard_base) + len(shard_end)
+
+    def flush():
+        nonlocal items, size
+        name = f"fundamentals-history/part-{len(shard_entries) + 1:06}.json"
+        content = shard_base + b",".join(items) + shard_end
+        path = output_dir / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(content)
+        shard_entries.append({"path": name, "observation_count": len(items),
+                              "sha256": hashlib.sha256(content).hexdigest()})
+        items, size = [], len(shard_base) + len(shard_end)
+
+    for row in document["rows"]:
+        encoded = compact_json(row).removesuffix(b"\n")
+        if len(shard_base) + len(encoded) + len(shard_end) > max_bytes:
+            raise ValueError("One daily history observation exceeds the per-file byte budget")
+        if size + bool(items) + len(encoded) > max_bytes:
+            flush()
+        size += bool(items) + len(encoded)
+        items.append(encoded)
+    if items:
+        flush()
+
+    manifest = {k: v for k, v in document.items() if k != "rows"}
+    manifest.update(schema_version=2, observation_count=len(document["rows"]), shards=shard_entries)
+    content = compact_json(manifest)
+    if len(content) > max_bytes:
+        raise ValueError("Daily history index exceeds the per-file byte budget")
+    index.write_bytes(content)
+    return [HISTORY_INDEX, *(s["path"] for s in shard_entries)]
+
+
+def read_history(path):
+    """Read a legacy file or reconstruct a complete, integrity-checked archive."""
+    path = Path(path)
+    document = read_json(path)
+    if document.get("schema_version") == 1:
+        if not isinstance(document.get("rows"), list):
+            raise ValueError("Invalid legacy history rows")
+        return document
+    if document.get("schema_version") != 2:
+        raise ValueError("Unrecognized daily history schema")
+    entries = document["shards"]
+    if not isinstance(entries, list) or not entries:
+        raise ValueError("Invalid daily history shard index")
+    rows, paths, keys = [], set(), set()
+    for entry in entries:
+        name = entry["path"]
+        if not isinstance(name, str) or not HISTORY_SHARD_PATTERN.fullmatch(name) or name in paths:
+            raise ValueError("Invalid or repeated daily history shard path")
+        paths.add(name)
+        raw = (path.parent / name).read_bytes()
+        if hashlib.sha256(raw).hexdigest() != entry["sha256"]:
+            raise ValueError(f"Daily history shard checksum mismatch: {name}")
+        part = json.loads(raw)["rows"]
+        if not isinstance(part, list) or not part or len(part) != entry["observation_count"]:
+            raise ValueError(f"Daily history shard count mismatch: {name}")
+        for row in part:
+            key = (row["symbol"], row["date"])
+            if key in keys:
+                raise ValueError("Repeated symbol/date in daily history shards")
+            keys.add(key)
+        rows.extend(part)
+    if len(rows) != document["observation_count"]:
+        raise ValueError("Daily history total count mismatch")
+    return {**{k: v for k, v in document.items() if k not in {"shards", "observation_count", "schema_version"}},
+            "schema_version": 1, "rows": rows}
+
+
+def validate_publish_file_sizes(output_dir):
+    """Fail closed before promotion, rather than on the later Git push."""
+    for path in Path(output_dir).rglob("*"):
+        if path.is_file() and path.stat().st_size > HISTORY_MAX_BYTES:
+            raise ValueError(f"Candidate file exceeds the publish byte budget: {path.relative_to(output_dir)}")
+
+
 def restore_history(server, published_dir, now=None):
-    path = Path(published_dir) / "fundamentals-history.json"
+    path = Path(published_dir) / HISTORY_INDEX
     if path.exists():
-        document = read_json(path)
-        if document.get("schema_version") != 1:
-            raise ValueError("Unrecognized daily history schema")
-        rows = document["rows"]
+        rows = read_history(path)["rows"]
+    elif (Path(published_dir) / "fundamentals-history").exists():
+        raise ValueError("Daily history shard directory exists without an index")
     else:
         # Bootstrap only the one genuinely stored previous retrieval. Never
         # backfill daily history from repeated builds or present-day prices.
@@ -90,14 +193,16 @@ def restore_history(server, published_dir, now=None):
     return len(rows)
 
 
-def export_history(server, output_dir, now=None):
+def export_history(server, output_dir, now=None, *, file_paths=None):
     with server.connect() as con:
         rows = [dict(r) for r in con.execute("select symbol,payload,fetched_at from fundamentals_snapshots")]
     rows = history_rows(server, rows, now)
     document = {"schema_version": 1, "date_basis": "UTC source retrieval date; latest retrieval per symbol/day",
                 "limitations": "Prospective provider snapshots, not point-in-time backtest data. Estimate/filing dates remain separate.",
                 "rows": rows}
-    write_json(Path(output_dir) / "fundamentals-history.json", document)
+    paths = write_history(output_dir, document)
+    if file_paths is not None:
+        file_paths.extend(paths)
     return document
 
 

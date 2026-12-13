@@ -29,7 +29,14 @@ consensus retains retrieval time across cache enrichment, while unknown estimate
 dates stay blank. Statement ends never imply primary filing verification.
 
 `docs/data/fundamentals-history.json` persists one latest retrieval per symbol and
-UTC date across clean builds. It can bootstrap the one stored previous retrieval,
+UTC date across clean builds. Compact JSON preserves all values, the URL and
+legacy schema v1 while they fit. If the archive exceeds 80 MiB, that URL
+serves a schema v2 index of checksummed JSON shards, each at most 80 MiB.
+The publisher restores either format and fails closed on an incomplete or
+damaged archive. The browser's dashboard endpoints are unchanged; consumers
+that read the archive directly should follow the index if its schema is v2.
+Oversized files are rejected before candidate promotion. The history can
+bootstrap the one stored previous retrieval,
 but never invents missing days. A metric needs five distinct daily observations
 spanning at least 90 calendar days before history context is enabled. This is a
 disclosed coverage policy, not a calibrated edge or a representative valuation

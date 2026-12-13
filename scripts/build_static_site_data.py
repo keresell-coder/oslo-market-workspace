@@ -847,13 +847,16 @@ def build_and_publish(args) -> int:
                 server=server, inputs=inputs, output_dir=candidate,
                 refresh=args.refresh, include_all_universe=args.include_all_universe, snapshot_id=snapshot_id,
             )
-            history = source_trust.export_history(server, candidate)
+            history_paths = []
+            history = source_trust.export_history(server, candidate, file_paths=history_paths)
             health = source_trust.validate_bundle(candidate, [r["symbol"] for r in inputs["watchlist"]["items"]], snapshot_id)
             manifest.update(snapshotId=snapshot_id, healthStatus=health["status"],
                             history={"path": "data/fundamentals-history.json", "dateBasis": history["date_basis"],
                                      "observationCount": len(history["rows"])})
-            manifest["outputFiles"].append("docs/data/fundamentals-history.json")
+            manifest["history"]["schemaVersion"] = 2 if len(history_paths) > 1 else 1
+            manifest["outputFiles"].extend(f"docs/data/{path}" for path in history_paths)
             write_json(candidate / "manifest.json", manifest)
+            source_trust.validate_publish_file_sizes(candidate)
             if not source_trust.promote(candidate, args.output_dir, health):
                 print(json.dumps(health, indent=2))
                 return 1
