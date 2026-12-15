@@ -34,7 +34,7 @@
         "met": false
       },
       {
-        "detail": "88 distinct daily snapshot(s), 97 calendar days; minimum 5 dates over 90 days.",
+        "detail": "89 distinct daily snapshot(s), 98 calendar days; minimum 5 dates over 90 days.",
         "key": "snapshot_history",
         "label": "Local multiple snapshots",
         "met": true
@@ -60,66 +60,66 @@
   },
   "ownHistory": {
     "firstSnapshotAt": "2026-09-08T19:28:39+00:00",
-    "lastSnapshotAt": "2026-12-14T23:10:18+00:00",
+    "lastSnapshotAt": "2026-12-15T12:51:53+00:00",
     "metrics": [
       {
-        "current": 25.015151515151516,
+        "current": 24.89393939393939,
         "historyMax": 77.70212765957447,
-        "historyMedian": 43.736111111111114,
+        "historyMedian": 43.63888888888889,
         "historyMin": 22.15151515151515,
         "key": "trailingPE",
         "label": "TTM P/E",
         "minimumDataMet": true,
         "minimumObservations": 5,
         "minimumSpanDays": 90,
-        "observations": 88,
-        "percentileInOwnHistory": 37.5,
-        "spanDays": 97,
+        "observations": 89,
+        "percentileInOwnHistory": 37.07865168539326,
+        "spanDays": 98,
         "unit": "x"
       },
       {
-        "current": 9.088081732185076,
+        "current": 9.044044994536693,
         "historyMax": 10.121212121212123,
-        "historyMedian": 9.188681888219639,
+        "historyMedian": 9.15702479338843,
         "historyMin": 8.047713805242022,
         "key": "forwardPE",
         "label": "Forward P/E",
         "minimumDataMet": true,
         "minimumObservations": 5,
         "minimumSpanDays": 90,
-        "observations": 88,
-        "percentileInOwnHistory": 46.590909090909086,
-        "spanDays": 97,
+        "observations": 89,
+        "percentileInOwnHistory": 42.69662921348314,
+        "spanDays": 98,
         "unit": "x"
       },
       {
-        "current": 0.9314790262066632,
+        "current": 0.9269654997320094,
         "historyMax": 1.067392941994553,
-        "historyMedian": 0.9301887221199625,
+        "historyMedian": 0.9288984180332619,
         "historyMin": 0.8248469632429688,
         "key": "priceToBook",
         "label": "P/B",
         "minimumDataMet": true,
         "minimumObservations": 5,
         "minimumSpanDays": 90,
-        "observations": 88,
-        "percentileInOwnHistory": 51.13636363636363,
-        "spanDays": 97,
+        "observations": 89,
+        "percentileInOwnHistory": 49.43820224719101,
+        "spanDays": 98,
         "unit": "x"
       },
       {
-        "current": 0.7489097829214889,
+        "current": 0.7452809088520488,
         "historyMax": 0.8308194953968648,
-        "historyMedian": 0.7322667887534212,
+        "historyMedian": 0.7329433510823588,
         "historyMin": 0.6631775049108539,
         "key": "priceToSalesTrailing12Months",
         "label": "P/S",
         "minimumDataMet": true,
         "minimumObservations": 5,
         "minimumSpanDays": 90,
-        "observations": 88,
-        "percentileInOwnHistory": 61.36363636363637,
-        "spanDays": 97,
+        "observations": 89,
+        "percentileInOwnHistory": 58.42696629213483,
+        "spanDays": 98,
         "unit": "x"
       },
       {
@@ -155,16 +155,16 @@
       {
         "current": 0.0,
         "historyMax": 1.0169491525423728,
-        "historyMedian": 0.852526553735095,
+        "historyMedian": 0.8493771234428085,
         "historyMin": 0.0,
         "key": "dividendYield",
         "label": "Dividend yield",
         "minimumDataMet": true,
         "minimumObservations": 5,
         "minimumSpanDays": 90,
-        "observations": 88,
-        "percentileInOwnHistory": 38.63636363636363,
-        "spanDays": 97,
+        "observations": 89,
+        "percentileInOwnHistory": 39.325842696629216,
+        "spanDays": 98,
         "unit": "%"
       },
       {
@@ -186,211 +186,211 @@
     "minimumObservations": 5,
     "minimumSpanDays": 90,
     "requirement": "Own-history context requires five distinct UTC retrieval dates spanning at least 90 calendar days. This is a coverage policy, not proof of a representative valuation cycle or a backtest.",
-    "snapshotCount": 88,
-    "spanDays": 97,
+    "snapshotCount": 89,
+    "spanDays": 98,
     "status": "usable history",
     "symbol": "ELK.OL",
     "trendCharts": [
       {
         "confidence": "screening-grade",
-        "fetchedAt": "2026-12-14T23:10:18+00:00",
+        "fetchedAt": "2026-12-15T12:51:53+00:00",
         "firstObservationAt": "2026-09-08T19:28:39+00:00",
         "key": "trailingPE",
         "label": "TTM P/E",
-        "lastObservationAt": "2026-12-14T23:10:18+00:00",
+        "lastObservationAt": "2026-12-15T12:51:53+00:00",
         "limitations": "Local snapshots only reflect dates when fundamentals were refreshed and inherit Yahoo/yfinance source limits.",
         "minimumObservations": 5,
         "minimumSpanDays": 90,
-        "observationCount": 88,
+        "observationCount": 89,
         "points": [
           {
             "date": "2026-09-08T19:28:39+00:00",
             "value": 76.375
           },
           {
-            "date": "2026-09-20T12:02:03+00:00",
-            "value": 72.70833333333333
+            "date": "2026-09-21T20:28:44+00:00",
+            "value": 74.58333333333333
           },
           {
             "date": "2026-10-03T12:16:06+00:00",
             "value": 70.75
           },
           {
-            "date": "2026-10-15T19:56:30+00:00",
-            "value": 44.88888888888889
+            "date": "2026-10-16T19:36:10+00:00",
+            "value": 45.05555555555556
           },
           {
             "date": "2026-10-28T21:11:49+00:00",
             "value": 43.44444444444445
           },
           {
-            "date": "2026-11-09T14:12:25+00:00",
-            "value": 23.409090909090907
+            "date": "2026-11-10T21:51:33+00:00",
+            "value": 24.28787878787879
           },
           {
             "date": "2026-11-22T15:03:33+00:00",
             "value": 22.96969696969697
           },
           {
-            "date": "2026-12-14T23:10:18+00:00",
-            "value": 25.015151515151516
+            "date": "2026-12-15T12:51:53+00:00",
+            "value": 24.89393939393939
           }
         ],
         "source": "local fundamentals snapshots",
-        "spanDays": 97,
+        "spanDays": 98,
         "status": "available",
         "type": "fundamental_snapshot",
         "unit": "x"
       },
       {
         "confidence": "screening-grade",
-        "fetchedAt": "2026-12-14T23:10:18+00:00",
+        "fetchedAt": "2026-12-15T12:51:53+00:00",
         "firstObservationAt": "2026-09-08T19:28:39+00:00",
         "key": "forwardPE",
         "label": "Forward P/E",
-        "lastObservationAt": "2026-12-14T23:10:18+00:00",
+        "lastObservationAt": "2026-12-15T12:51:53+00:00",
         "limitations": "Local snapshots only reflect dates when fundamentals were refreshed and inherit Yahoo/yfinance source limits.",
         "minimumObservations": 5,
         "minimumSpanDays": 90,
-        "observationCount": 88,
+        "observationCount": 89,
         "points": [
           {
             "date": "2026-09-08T19:28:39+00:00",
             "value": 9.799361678240926
           },
           {
-            "date": "2026-09-20T12:02:03+00:00",
-            "value": 9.614325068870523
+            "date": "2026-09-21T20:28:44+00:00",
+            "value": 9.862258953168043
           },
           {
             "date": "2026-10-03T12:16:06+00:00",
             "value": 9.355371900826446
           },
           {
-            "date": "2026-10-15T19:56:30+00:00",
-            "value": 9.52689756816507
+            "date": "2026-10-16T19:36:10+00:00",
+            "value": 9.562269712601326
           },
           {
             "date": "2026-10-28T21:11:49+00:00",
             "value": 9.220338983050848
           },
           {
-            "date": "2026-11-09T14:12:25+00:00",
-            "value": 8.504594958343999
+            "date": "2026-11-10T21:51:33+00:00",
+            "value": 8.823861306294777
           },
           {
             "date": "2026-11-22T15:03:33+00:00",
             "value": 8.34496178436861
           },
           {
-            "date": "2026-12-14T23:10:18+00:00",
-            "value": 9.088081732185076
+            "date": "2026-12-15T12:51:53+00:00",
+            "value": 9.044044994536693
           }
         ],
         "source": "local fundamentals snapshots",
-        "spanDays": 97,
+        "spanDays": 98,
         "status": "available",
         "type": "fundamental_snapshot",
         "unit": "x"
       },
       {
         "confidence": "screening-grade",
-        "fetchedAt": "2026-12-14T23:10:18+00:00",
+        "fetchedAt": "2026-12-15T12:51:53+00:00",
         "firstObservationAt": "2026-09-08T19:28:39+00:00",
         "key": "priceToBook",
         "label": "P/B",
-        "lastObservationAt": "2026-12-14T23:10:18+00:00",
+        "lastObservationAt": "2026-12-15T12:51:53+00:00",
         "limitations": "Local snapshots only reflect dates when fundamentals were refreshed and inherit Yahoo/yfinance source limits.",
         "minimumObservations": 5,
         "minimumSpanDays": 90,
-        "observationCount": 88,
+        "observationCount": 89,
         "points": [
           {
             "date": "2026-09-08T19:28:39+00:00",
             "value": 1.0621776670336673
           },
           {
-            "date": "2026-09-20T12:02:03+00:00",
-            "value": 1.0111838674161209
+            "date": "2026-09-21T20:28:44+00:00",
+            "value": 1.037260242220548
           },
           {
             "date": "2026-10-03T12:16:06+00:00",
             "value": 0.9839485426203859
           },
           {
-            "date": "2026-10-15T19:56:30+00:00",
-            "value": 0.9364315929767629
+            "date": "2026-10-16T19:36:10+00:00",
+            "value": 0.9399084429506865
           },
           {
             "date": "2026-10-28T21:11:49+00:00",
             "value": 0.9062988932027582
           },
           {
-            "date": "2026-11-09T14:12:25+00:00",
-            "value": 0.8716748004175012
+            "date": "2026-11-10T21:51:33+00:00",
+            "value": 0.9043978673587408
           },
           {
             "date": "2026-11-22T15:03:33+00:00",
             "value": 0.8553132669468815
           },
           {
-            "date": "2026-12-14T23:10:18+00:00",
-            "value": 0.9314790262066632
+            "date": "2026-12-15T12:51:53+00:00",
+            "value": 0.9269654997320094
           }
         ],
         "source": "local fundamentals snapshots",
-        "spanDays": 97,
+        "spanDays": 98,
         "status": "available",
         "type": "fundamental_snapshot",
         "unit": "x"
       },
       {
         "confidence": "screening-grade",
-        "fetchedAt": "2026-12-14T23:10:18+00:00",
+        "fetchedAt": "2026-12-15T12:51:53+00:00",
         "firstObservationAt": "2026-09-08T19:28:39+00:00",
         "key": "priceToSalesTrailing12Months",
         "label": "P/S",
-        "lastObservationAt": "2026-12-14T23:10:18+00:00",
+        "lastObservationAt": "2026-12-15T12:51:53+00:00",
         "limitations": "Local snapshots only reflect dates when fundamentals were refreshed and inherit Yahoo/yfinance source limits.",
         "minimumObservations": 5,
         "minimumSpanDays": 90,
-        "observationCount": 88,
+        "observationCount": 89,
         "points": [
           {
             "date": "2026-09-08T19:28:39+00:00",
             "value": 0.8267601214232396
           },
           {
-            "date": "2026-09-20T12:02:03+00:00",
-            "value": 0.7870684647922369
+            "date": "2026-09-21T20:28:44+00:00",
+            "value": 0.8073652709629261
           },
           {
             "date": "2026-10-03T12:16:06+00:00",
             "value": 0.7658693844239861
           },
           {
-            "date": "2026-10-15T19:56:30+00:00",
-            "value": 0.7288839771087335
+            "date": "2026-10-16T19:36:10+00:00",
+            "value": 0.7315902264244837
           },
           {
             "date": "2026-10-28T21:11:49+00:00",
             "value": 0.7054298163722319
           },
           {
-            "date": "2026-11-09T14:12:25+00:00",
-            "value": 0.700827073381295
+            "date": "2026-11-10T21:51:33+00:00",
+            "value": 0.7271365385048483
           },
           {
             "date": "2026-11-22T15:03:33+00:00",
             "value": 0.6876724048795746
           },
           {
-            "date": "2026-12-14T23:10:18+00:00",
-            "value": 0.7489097829214889
+            "date": "2026-12-15T12:51:53+00:00",
+            "value": 0.7452809088520488
           }
         ],
         "source": "local fundamentals snapshots",
-        "spanDays": 97,
+        "spanDays": 98,
         "status": "available",
         "type": "fundamental_snapshot",
         "unit": "x"
@@ -433,38 +433,38 @@
       },
       {
         "confidence": "screening-grade",
-        "fetchedAt": "2026-12-14T23:10:18+00:00",
+        "fetchedAt": "2026-12-15T12:51:53+00:00",
         "firstObservationAt": "2026-09-08T19:28:39+00:00",
         "key": "dividendYield",
         "label": "Dividend yield",
-        "lastObservationAt": "2026-12-14T23:10:18+00:00",
+        "lastObservationAt": "2026-12-15T12:51:53+00:00",
         "limitations": "Local snapshots only reflect dates when fundamentals were refreshed and inherit Yahoo/yfinance source limits.",
         "minimumObservations": 5,
         "minimumSpanDays": 90,
-        "observationCount": 88,
+        "observationCount": 89,
         "points": [
           {
             "date": "2026-09-08T19:28:39+00:00",
             "value": 0.8183306055646482
           },
           {
-            "date": "2026-09-20T12:02:03+00:00",
-            "value": 0.8595988538681949
+            "date": "2026-09-21T20:28:44+00:00",
+            "value": 0.8379888268156425
           },
           {
             "date": "2026-10-03T12:16:06+00:00",
             "value": 0.8833922261484097
           },
           {
-            "date": "2026-10-15T19:56:30+00:00",
-            "value": 0.9282178217821782
+            "date": "2026-10-16T19:36:10+00:00",
+            "value": 0.9247842170160296
           },
           {
             "date": "2026-10-28T21:11:49+00:00",
             "value": 0.9590792838874679
           },
           {
-            "date": "2026-11-09T14:12:25+00:00",
+            "date": "2026-11-10T21:51:33+00:00",
             "value": 0.0
           },
           {
@@ -472,28 +472,18 @@
             "value": 0.0
           },
           {
-            "date": "2026-12-14T23:10:18+00:00",
+            "date": "2026-12-15T12:51:53+00:00",
             "value": 0.0
           }
         ],
         "source": "local fundamentals snapshots",
-        "spanDays": 97,
+        "spanDays": 98,
         "status": "available",
         "type": "fundamental_snapshot",
         "unit": "%"
       }
     ],
     "trendRows": [
-      {
-        "dividendYield": 0.0,
-        "enterpriseToEbitda": null,
-        "enterpriseToRevenue": null,
-        "fetchedAt": "2026-11-27T15:28:22+00:00",
-        "forwardPE": 8.647714355701245,
-        "priceToBook": 0.886343761460126,
-        "priceToSalesTrailing12Months": 0.7126209781670316,
-        "trailingPE": 23.803030303030305
-      },
       {
         "dividendYield": 0.0,
         "enterpriseToEbitda": null,
@@ -563,6 +553,16 @@
         "priceToBook": 0.9314790262066632,
         "priceToSalesTrailing12Months": 0.7489097829214889,
         "trailingPE": 25.015151515151516
+      },
+      {
+        "dividendYield": 0.0,
+        "enterpriseToEbitda": null,
+        "enterpriseToRevenue": null,
+        "fetchedAt": "2026-12-15T12:51:53+00:00",
+        "forwardPE": 9.044044994536693,
+        "priceToBook": 0.9269654997320094,
+        "priceToSalesTrailing12Months": 0.7452809088520488,
+        "trailingPE": 24.89393939393939
       }
     ]
   },
@@ -607,7 +607,7 @@
     "status": "not configured",
     "symbol": "ELK.OL"
   },
-  "snapshotId": "dc9c2a60c7ed40baadd67525838f16d1",
+  "snapshotId": "0c68560b12e14f939c727bf196b363cc",
   "status": "missing",
   "symbol": "ELK.OL"
 }
