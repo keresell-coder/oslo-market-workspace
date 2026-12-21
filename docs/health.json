@@ -13,15 +13,15 @@
     "refreshed": 20,
     "stale_quote_dates": 0,
     "statement_periods": 112,
-    "technical_current": 14,
+    "technical_current": 0,
     "technical_missing": 1,
-    "technical_withheld": 5,
+    "technical_withheld": 19,
     "unvalidated_us_quote_sessions": 1
   },
-  "evaluated_at": "2026-12-21T13:27:48.347460+00:00",
-  "expected_session": "2026-12-18",
+  "evaluated_at": "2026-12-21T23:10:17.051180+00:00",
+  "expected_session": "2026-12-21",
   "expected_session_scope": "Euronext Oslo only; no Nasdaq session validation",
-  "generated_at": "2026-12-21T13:27:48.347460+00:00",
+  "generated_at": "2026-12-21T23:10:17.051180+00:00",
   "issues": [
     "HAFNI.OL: peer source coverage incomplete",
     "NOD.OL: peer source coverage incomplete",
@@ -29,10 +29,11 @@
     "TEL.OL: peer source coverage incomplete",
     "VSAT: provider-observed USD quote date only; Nasdaq session freshness is not validated and Oslo technical coverage is unavailable",
     "Primary filing verification: 0/112 statement periods reviewed; filing publication dates unverified",
+    "Technical source blocked/unverified; signal and sizing labels withheld",
     "NewsWeb source coverage incomplete; absence of events is not verified"
   ],
-  "last_good_snapshot_id": "13e39483e733474eb01f0a810ea4f731",
-  "market_data_as_of": "2026-12-18",
+  "last_good_snapshot_id": "6bca141b5126431a93c6e5bade00ee3c",
+  "market_data_as_of": "2026-12-21",
   "missing_peers": [
     "SDRL.OL",
     "SHLF.OL",
@@ -48,13 +49,14 @@
     "TEL.OL: peer source coverage incomplete",
     "VSAT: provider-observed USD quote date only; Nasdaq session freshness is not validated and Oslo technical coverage is unavailable",
     "Primary filing verification: 0/112 statement periods reviewed; filing publication dates unverified",
+    "Technical source blocked/unverified; signal and sizing labels withheld",
     "NewsWeb source coverage incomplete; absence of events is not verified"
   ],
   "schema": "oslo_workspace.health.v1",
-  "snapshot_id": "13e39483e733474eb01f0a810ea4f731",
-  "source_fetched_at": "2026-12-21T13:26:20+00:00",
+  "snapshot_id": "6bca141b5126431a93c6e5bade00ee3c",
+  "source_fetched_at": "2026-12-21T23:08:31+00:00",
   "source_observation_end": "2026-12-21",
-  "source_observation_start": "2026-12-18",
+  "source_observation_start": "2026-12-21",
   "sources": {
     "news": {
       "missingDataPolicy": "No row means no NewsWeb/manual row was found during the on-demand lookup; verify the issuer directly if needed.",
@@ -74,278 +76,1552 @@
       "watchlistCount": 20
     },
     "technical": {
-      "actionable": true,
+      "actionable": false,
       "calendar_verified_through": 2026,
       "coverage": {
-        "actionable_count": 255,
-        "current": 255,
-        "current_ratio": 0.8823529411764706,
+        "actionable_count": 0,
+        "current": 0,
+        "current_ratio": 0.0,
         "invalid": 34,
         "min_current_ratio": 0.0034602076124567475,
         "missing": 0,
         "received_count": 289,
-        "stale": 0,
+        "stale": 255,
         "universe_count": 289
       },
-      "eligible_tickers": [
-        "INSTA.OL",
-        "LOKO.OL",
-        "5PG.OL",
-        "GENO.OL",
-        "HUNT.OL",
-        "NSKOG.OL",
-        "DFENS.OL",
-        "GIGA.OL",
-        "KLDVK.OL",
-        "DELIA.OL",
-        "AFISH.OL",
-        "OTOVO.OL",
-        "HSPG.OL",
-        "HBC.OL",
-        "CAVEN.OL",
-        "STRO.OL",
-        "CYVIZ.OL",
-        "HPUR.OL",
-        "NISB.OL",
-        "HDLY.OL",
-        "KING.OL",
-        "IOX.OL",
-        "BCS.OL",
-        "AUTO.OL",
-        "HAVI.OL",
-        "SUBC.OL",
-        "APR.OL",
-        "NKR.OL",
-        "JACK.OL",
-        "ARR.OL",
-        "EAM.OL",
-        "VEI.OL",
-        "STST.OL",
-        "IDEX.OL",
-        "WWIB.OL",
-        "SMOP.OL",
-        "SNTIA.OL",
-        "CLOUD.OL",
-        "XPLRA.OL",
-        "PLGC.OL",
-        "GOD.OL",
-        "VVL.OL",
-        "ATEA.OL",
-        "ZAP.OL",
-        "AFG.OL",
-        "ENDUR.OL",
-        "VOW.OL",
-        "GSF.OL",
-        "BAKKA.OL",
-        "NOM.OL",
-        "NBX.OL",
-        "CAPSL.OL",
-        "LIFE.OL",
-        "PYRUM.OL",
-        "QEC.OL",
-        "EQVA.OL",
-        "BSP.OL",
-        "MPCC.OL",
-        "HKY.OL",
-        "ZLNA.OL",
-        "LINK.OL",
-        "SALM.OL",
-        "BNOR.OL",
-        "VAR.OL",
-        "ELABS.OL",
-        "ENVIP.OL",
-        "AIX.OL",
-        "NOHAL.OL",
-        "TRMED.OL",
-        "TINDE.OL",
-        "POLAR.OL",
-        "ENERG.OL",
-        "OUTLT.OL",
-        "WSTEP.OL",
-        "AKRBP.OL",
-        "VOIM.OL",
-        "AKER.OL",
-        "ADS.OL",
-        "GEM.OL",
-        "SB1NO.OL",
-        "DVD.OL",
-        "SOGN.OL",
-        "LSG.OL",
-        "MOWI.OL",
-        "ARCH.OL",
-        "ACED.OL",
-        "REFL.OL",
-        "AGLX.OL",
-        "QGAS.OL",
-        "B2I.OL",
-        "GRONG.OL",
-        "VISTN.OL",
-        "BARRA.OL",
-        "SPOL.OL",
-        "AQUA.OL",
-        "DNB.OL",
-        "PSE.OL",
-        "EQNR.OL",
-        "NORDH.OL",
-        "LUMI.OL",
-        "KRAB.OL",
-        "TOM.OL",
-        "NEL.OL",
-        "SDSD.OL",
-        "NTI.OL",
-        "ISLAX.OL",
-        "SALME.OL",
-        "SCANA.OL",
-        "PNOR.OL",
-        "NHY.OL",
-        "CODE.OL",
-        "MORG.OL",
-        "NOL.OL",
-        "INIFY.OL",
-        "OTEC.OL",
-        "CRNA.OL",
-        "BWE.OL",
-        "EPR.OL",
-        "AFK.OL",
-        "SNM.OL",
-        "CONTX.OL",
-        "PLCAN.OL",
-        "REACH.OL",
-        "PEN.OL",
-        "ABS.OL",
-        "SPOG.OL",
-        "OTL.OL",
-        "NORTH.OL",
-        "PARB.OL",
-        "SBO.OL",
-        "NAVA.OL",
-        "NOSN.OL",
-        "ZENA.OL",
-        "OSUN.OL",
-        "HUDL.OL",
-        "MING.OL",
-        "HAUTO.OL",
-        "MAS.OL",
-        "SOFTX.OL",
-        "HELG.OL",
-        "TRSB.OL",
-        "SBNOR.OL",
-        "SNOR.OL",
-        "SKUE.OL",
-        "FFSB.OL",
-        "SAGA.OL",
-        "ROMER.OL",
-        "AUSS.OL",
-        "ABG.OL",
-        "ROGS.OL",
-        "ALNG.OL",
-        "ITERA.OL",
-        "NOFIN.OL",
-        "ACR.OL",
-        "ROM.OL",
-        "BALT.OL",
-        "STB.OL",
-        "DNO.OL",
-        "PPG.OL",
-        "VEND.OL",
-        "VTURA.OL",
-        "BMA.OL",
-        "OBSRV.OL",
-        "VLCC.OL",
-        "HGSB.OL",
-        "BOHUS.OL",
-        "OMDA.OL",
-        "AKSO.OL",
-        "NORAM.OL",
-        "SEA1.OL",
-        "SOAG.OL",
-        "KOMPL.OL",
-        "NAPA.OL",
-        "WEST.OL",
-        "YAR.OL",
-        "BEWI.OL",
-        "PHO.OL",
-        "NYKD.OL",
-        "NOAP.OL",
-        "NONG.OL",
-        "INDCT.OL",
-        "AASB.OL",
-        "PLT.OL",
-        "GEOS.OL",
-        "LYTIX.OL",
-        "MEDI.OL",
-        "ABTEC.OL",
-        "BIEN.OL",
-        "BOR.OL",
-        "SB68.OL",
-        "KIT.OL",
-        "RING.OL",
-        "NCOD.OL",
-        "MULTI.OL",
-        "HERMA.OL",
-        "CAMBI.OL",
-        "MGN.OL",
-        "CAPT.OL",
-        "MELG.OL",
-        "GYL.OL",
-        "TEKNA.OL",
-        "KOA.OL",
-        "SOFF.OL",
-        "SCATC.OL",
-        "KOG.OL",
-        "AKAST.OL",
-        "ELO.OL",
-        "NTG.OL",
-        "PRS.OL",
-        "DSRT.OL",
-        "GJF.OL",
-        "SATS.OL",
-        "BONHR.OL",
-        "ININ.OL",
-        "AKOBO.OL",
-        "TGS.OL",
-        "AURG.OL",
-        "PROT.OL",
-        "HEX.OL",
-        "WWI.OL",
-        "ANDF.OL",
-        "OKEA.OL",
-        "ENSU.OL",
-        "NRC.OL",
-        "KMAR.OL",
-        "MDATA.OL",
-        "NOD.OL",
-        "ODL.OL",
-        "ENH.OL",
-        "TECH.OL",
-        "TEL.OL",
-        "ENTRA.OL",
-        "ODF.OL",
-        "STECH.OL",
-        "PLSV.OL",
-        "HAV.OL",
-        "BORR.OL",
-        "BOUV.OL",
-        "ORK.OL",
-        "KID.OL",
-        "ODFB.OL",
-        "NORBT.OL",
-        "ELK.OL",
-        "SOMA.OL",
-        "PEXIP.OL",
-        "BRG.OL",
-        "ONCIN.OL",
-        "DOFG.OL",
-        "EIOF.OL",
-        "AZT.OL",
-        "SKAND.OL",
-        "NORCO.OL",
-        "NAS.OL",
-        "MORLD.OL",
-        "GENT.OL"
-      ],
-      "evaluated_at": "2026-12-21T13:26:18.852457+00:00",
+      "eligible_tickers": [],
+      "evaluated_at": "2026-12-21T23:08:31.364235+00:00",
       "excluded": [
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "INSTA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "LOKO.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "5PG.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "GENO.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "HUNT.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NSKOG.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "DFENS.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "GIGA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "KLDVK.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "DELIA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "AFISH.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "OTOVO.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "HSPG.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "HBC.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "CAVEN.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "STRO.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "CYVIZ.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "HPUR.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NISB.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "HDLY.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "KING.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "IOX.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "BCS.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "AUTO.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "HAVI.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SUBC.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "APR.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NKR.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "JACK.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ARR.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "EAM.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "VEI.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "STST.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "IDEX.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "WWIB.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SMOP.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SNTIA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "CLOUD.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "XPLRA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "PLGC.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "GOD.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "VVL.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ATEA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ZAP.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "AFG.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ENDUR.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "VOW.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "GSF.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "BAKKA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NOM.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NBX.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "CAPSL.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "LIFE.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "PYRUM.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "QEC.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "EQVA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "BSP.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "MPCC.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "HKY.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ZLNA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "LINK.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SALM.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "BNOR.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "VAR.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ELABS.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ENVIP.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "AIX.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NOHAL.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "TRMED.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "TINDE.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "POLAR.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ENERG.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "OUTLT.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "WSTEP.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "AKRBP.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "VOIM.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "AKER.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ADS.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "GEM.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SB1NO.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "DVD.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SOGN.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "LSG.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "MOWI.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ARCH.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ACED.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "REFL.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "AGLX.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "QGAS.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "B2I.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "GRONG.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "VISTN.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "BARRA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SPOL.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "AQUA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "DNB.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "PSE.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "EQNR.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NORDH.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "LUMI.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "KRAB.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "TOM.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NEL.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SDSD.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NTI.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ISLAX.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SALME.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SCANA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "PNOR.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NHY.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "CODE.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "MORG.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NOL.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "INIFY.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "OTEC.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "CRNA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "BWE.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "EPR.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "AFK.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SNM.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "CONTX.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "PLCAN.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "REACH.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "PEN.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ABS.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SPOG.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "OTL.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NORTH.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "PARB.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SBO.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NAVA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NOSN.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ZENA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "OSUN.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "HUDL.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "MING.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "HAUTO.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "MAS.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SOFTX.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "HELG.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "TRSB.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SBNOR.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SNOR.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SKUE.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "FFSB.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SAGA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ROMER.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "AUSS.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ABG.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ROGS.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ALNG.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ITERA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NOFIN.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ACR.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ROM.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "BALT.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "STB.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "DNO.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "PPG.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "VEND.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "VTURA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "BMA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "OBSRV.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "VLCC.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "HGSB.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "BOHUS.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "OMDA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "AKSO.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NORAM.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SEA1.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SOAG.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "KOMPL.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NAPA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "WEST.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "YAR.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "BEWI.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "PHO.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NYKD.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NOAP.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NONG.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "INDCT.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "AASB.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "PLT.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "GEOS.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "LYTIX.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "MEDI.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ABTEC.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "BIEN.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "BOR.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SB68.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "KIT.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "RING.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NCOD.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "MULTI.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "HERMA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "CAMBI.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "MGN.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "CAPT.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "MELG.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "GYL.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "TEKNA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "KOA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SOFF.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SCATC.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "KOG.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "AKAST.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ELO.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NTG.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "PRS.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "DSRT.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "GJF.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SATS.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "BONHR.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ININ.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "AKOBO.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "TGS.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "AURG.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "PROT.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "HEX.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "WWI.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ANDF.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "OKEA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ENSU.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NRC.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "KMAR.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "MDATA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NOD.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ODL.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ENH.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "TECH.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "TEL.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ENTRA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ODF.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "STECH.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "PLSV.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "HAV.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "BORR.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "BOUV.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ORK.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "KID.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ODFB.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NORBT.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ELK.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SOMA.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "PEXIP.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "BRG.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "ONCIN.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "DOFG.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "EIOF.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "AZT.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "SKAND.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NORCO.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "NAS.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "MORLD.OL"
+        },
+        {
+          "data_status": "stale",
+          "market_data_as_of": "2026-12-18",
+          "reason": "missing_expected_completed_session",
+          "ticker": "GENT.OL"
+        },
         {
           "data_status": "invalid",
           "market_data_as_of": null,
@@ -551,18 +1827,21 @@
           "ticker": "WAWI.OL"
         }
       ],
-      "expected_session": "2026-12-18",
+      "expected_session": "2026-12-21",
       "generated_at": "2026-12-19T09:42:05Z",
       "market_data_as_of": "2026-12-18",
       "observation_dates": {
         "2026-12-18": 261
       },
-      "reasons": [],
+      "reasons": [
+        "current_coverage_below_minimum",
+        "snapshot_session_is_not_current"
+      ],
       "schema": "oslo_screener.health.v1",
       "session_policy": "Completed Oslo cash session plus 15-minute feed buffer; never intraday.",
       "snapshot_id": "b938b64fe04c4cddb02f5beeded1c8f1",
-      "status": "degraded",
-      "valid_until": "2026-12-21T16:45:00+01:00"
+      "status": "blocked",
+      "valid_until": "2026-12-22T16:45:00+01:00"
     }
   },
   "statements": {
@@ -571,5 +1850,5 @@
     "latest_period_start": "2026-09-30"
   },
   "status": "degraded",
-  "valid_until": "2026-12-21T16:45:00+01:00"
+  "valid_until": "2026-12-22T16:45:00+01:00"
 }
