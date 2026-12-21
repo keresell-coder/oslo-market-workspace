@@ -35,7 +35,7 @@
         "met": false
       },
       {
-        "detail": "46 distinct daily snapshot(s), 55 calendar days; minimum 5 dates over 90 days.",
+        "detail": "47 distinct daily snapshot(s), 56 calendar days; minimum 5 dates over 90 days.",
         "key": "snapshot_history",
         "label": "Local multiple snapshots",
         "met": false
@@ -61,7 +61,7 @@
   },
   "ownHistory": {
     "firstSnapshotAt": "2026-10-26T21:49:49+00:00",
-    "lastSnapshotAt": "2026-12-20T13:03:09+00:00",
+    "lastSnapshotAt": "2026-12-21T13:26:43+00:00",
     "metrics": [
       {
         "current": null,
@@ -79,48 +79,48 @@
         "unit": "x"
       },
       {
-        "current": 14.38730853391685,
+        "current": 14.30915911222257,
         "historyMax": 14.738980931541107,
-        "historyMedian": 13.386995936230072,
+        "historyMedian": 13.47296030009378,
         "historyMin": 9.14887868143745,
         "key": "forwardPE",
         "label": "Forward P/E",
         "minimumDataMet": false,
         "minimumObservations": 5,
         "minimumSpanDays": 90,
-        "observations": 46,
-        "percentileInOwnHistory": 91.30434782608695,
-        "spanDays": 55,
+        "observations": 47,
+        "percentileInOwnHistory": 82.97872340425532,
+        "spanDays": 56,
         "unit": "x"
       },
       {
-        "current": 1.7565788218231781,
+        "current": 1.7470373833559147,
         "historyMax": 1.799515294925863,
-        "historyMedian": 1.6344484094422076,
+        "historyMedian": 1.6449439917561972,
         "historyMin": 1.3267271320636698,
         "key": "priceToBook",
         "label": "P/B",
         "minimumDataMet": false,
         "minimumObservations": 5,
         "minimumSpanDays": 90,
-        "observations": 46,
-        "percentileInOwnHistory": 91.30434782608695,
-        "spanDays": 55,
+        "observations": 47,
+        "percentileInOwnHistory": 82.97872340425532,
+        "spanDays": 56,
         "unit": "x"
       },
       {
-        "current": 3.377431507805326,
+        "current": 3.3590857814508723,
         "historyMax": 3.4824632175032173,
-        "historyMedian": 3.221493421487603,
+        "historyMedian": 3.2288316179981633,
         "historyMin": 2.955481917355372,
         "key": "priceToSalesTrailing12Months",
         "label": "P/S",
         "minimumDataMet": false,
         "minimumObservations": 5,
         "minimumSpanDays": 90,
-        "observations": 46,
-        "percentileInOwnHistory": 76.08695652173914,
-        "spanDays": 55,
+        "observations": 47,
+        "percentileInOwnHistory": 68.08510638297872,
+        "spanDays": 56,
         "unit": "x"
       },
       {
@@ -163,9 +163,9 @@
         "minimumDataMet": false,
         "minimumObservations": 5,
         "minimumSpanDays": 90,
-        "observations": 46,
+        "observations": 47,
         "percentileInOwnHistory": 100.0,
-        "spanDays": 55,
+        "spanDays": 56,
         "unit": "%"
       },
       {
@@ -187,8 +187,8 @@
     "minimumObservations": 5,
     "minimumSpanDays": 90,
     "requirement": "Own-history context requires five distinct UTC retrieval dates spanning at least 90 calendar days. This is a coverage policy, not proof of a representative valuation cycle or a backtest.",
-    "snapshotCount": 46,
-    "spanDays": 55,
+    "snapshotCount": 47,
+    "spanDays": 56,
     "status": "insufficient history",
     "symbol": "SCATC.OL",
     "trendCharts": [
@@ -212,54 +212,54 @@
       },
       {
         "confidence": "insufficient observations",
-        "fetchedAt": "2026-12-20T13:03:09+00:00",
+        "fetchedAt": "2026-12-21T13:26:43+00:00",
         "firstObservationAt": "2026-10-26T21:49:49+00:00",
         "key": "forwardPE",
         "label": "Forward P/E",
-        "lastObservationAt": "2026-12-20T13:03:09+00:00",
+        "lastObservationAt": "2026-12-21T13:26:43+00:00",
         "limitations": "Local snapshots only reflect dates when fundamentals were refreshed and inherit Yahoo/yfinance source limits.",
         "minimumObservations": 5,
         "minimumSpanDays": 90,
-        "observationCount": 46,
+        "observationCount": 47,
         "points": [],
         "source": "local fundamentals snapshots",
-        "spanDays": 55,
+        "spanDays": 56,
         "status": "insufficient observations",
         "type": "fundamental_snapshot",
         "unit": "x"
       },
       {
         "confidence": "insufficient observations",
-        "fetchedAt": "2026-12-20T13:03:09+00:00",
+        "fetchedAt": "2026-12-21T13:26:43+00:00",
         "firstObservationAt": "2026-10-26T21:49:49+00:00",
         "key": "priceToBook",
         "label": "P/B",
-        "lastObservationAt": "2026-12-20T13:03:09+00:00",
+        "lastObservationAt": "2026-12-21T13:26:43+00:00",
         "limitations": "Local snapshots only reflect dates when fundamentals were refreshed and inherit Yahoo/yfinance source limits.",
         "minimumObservations": 5,
         "minimumSpanDays": 90,
-        "observationCount": 46,
+        "observationCount": 47,
         "points": [],
         "source": "local fundamentals snapshots",
-        "spanDays": 55,
+        "spanDays": 56,
         "status": "insufficient observations",
         "type": "fundamental_snapshot",
         "unit": "x"
       },
       {
         "confidence": "insufficient observations",
-        "fetchedAt": "2026-12-20T13:03:09+00:00",
+        "fetchedAt": "2026-12-21T13:26:43+00:00",
         "firstObservationAt": "2026-10-26T21:49:49+00:00",
         "key": "priceToSalesTrailing12Months",
         "label": "P/S",
-        "lastObservationAt": "2026-12-20T13:03:09+00:00",
+        "lastObservationAt": "2026-12-21T13:26:43+00:00",
         "limitations": "Local snapshots only reflect dates when fundamentals were refreshed and inherit Yahoo/yfinance source limits.",
         "minimumObservations": 5,
         "minimumSpanDays": 90,
-        "observationCount": 46,
+        "observationCount": 47,
         "points": [],
         "source": "local fundamentals snapshots",
-        "spanDays": 55,
+        "spanDays": 56,
         "status": "insufficient observations",
         "type": "fundamental_snapshot",
         "unit": "x"
@@ -302,34 +302,24 @@
       },
       {
         "confidence": "insufficient observations",
-        "fetchedAt": "2026-12-20T13:03:09+00:00",
+        "fetchedAt": "2026-12-21T13:26:43+00:00",
         "firstObservationAt": "2026-10-26T21:49:49+00:00",
         "key": "dividendYield",
         "label": "Dividend yield",
-        "lastObservationAt": "2026-12-20T13:03:09+00:00",
+        "lastObservationAt": "2026-12-21T13:26:43+00:00",
         "limitations": "Local snapshots only reflect dates when fundamentals were refreshed and inherit Yahoo/yfinance source limits.",
         "minimumObservations": 5,
         "minimumSpanDays": 90,
-        "observationCount": 46,
+        "observationCount": 47,
         "points": [],
         "source": "local fundamentals snapshots",
-        "spanDays": 55,
+        "spanDays": 56,
         "status": "insufficient observations",
         "type": "fundamental_snapshot",
         "unit": "%"
       }
     ],
     "trendRows": [
-      {
-        "dividendYield": 0.0,
-        "enterpriseToEbitda": null,
-        "enterpriseToRevenue": null,
-        "fetchedAt": "2026-12-13T22:36:56+00:00",
-        "forwardPE": 14.426383244763988,
-        "priceToBook": 1.7613495410568096,
-        "priceToSalesTrailing12Months": 3.3866042534435263,
-        "trailingPE": null
-      },
       {
         "dividendYield": 0.0,
         "enterpriseToEbitda": null,
@@ -399,6 +389,16 @@
         "priceToBook": 1.7565788218231781,
         "priceToSalesTrailing12Months": 3.377431507805326,
         "trailingPE": null
+      },
+      {
+        "dividendYield": 0.0,
+        "enterpriseToEbitda": null,
+        "enterpriseToRevenue": null,
+        "fetchedAt": "2026-12-21T13:26:43+00:00",
+        "forwardPE": 14.30915911222257,
+        "priceToBook": 1.7470373833559147,
+        "priceToSalesTrailing12Months": 3.3590857814508723,
+        "trailingPE": null
       }
     ]
   },
@@ -443,7 +443,7 @@
     "status": "not configured",
     "symbol": "SCATC.OL"
   },
-  "snapshotId": "ce4670a0a36f4b1bbbef2489dd211448",
+  "snapshotId": "13e39483e733474eb01f0a810ea4f731",
   "status": "missing",
   "symbol": "SCATC.OL"
 }
